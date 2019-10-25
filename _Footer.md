@@ -1,0 +1,1 @@
+[[https://github.com/progettazionemauro/sgbsite/blob/master/apple-touch-icon-precomposed.png|alt=octocat]]
